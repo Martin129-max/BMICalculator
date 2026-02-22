@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="BMI_Calculator.Pages.MainPage">
+
+    <VerticalStackLayout Padding="30" Spacing="15">
+
+        <Label 
+            Text="BMI Calculator"
+            FontSize="24"
+            HorizontalOptions="Center" />
+
+        <Entry
+            x:Name="HeightEntry"
+            Placeholder="Enter height (cm)"
+            Keyboard="Numeric" />
+
+        <Entry
+            x:Name="WeightEntry"
+            Placeholder="Enter weight (kg)"
+            Keyboard="Numeric" />
+
+        <Button
+            Text="Calculate BMI"
+            Clicked="OnCalculateClicked" />
+
+        <Label
+            x:Name="ResultLabel"
+            FontSize="18"
+            HorizontalOptions="Center" />
+
+    </VerticalStackLayout>
+
+</ContentPage>
